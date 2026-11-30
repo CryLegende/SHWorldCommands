@@ -1,3 +1,5 @@
+> **Archivé.** Ce plugin ne tourne plus sur aucun serveur : EasyAdminEvents et SHParkour gardent eux-mêmes les objets reçus pendant un évènement ou un parcours et les rendent à la sortie. Ce dépôt n'est plus mis à jour.
+
 <div align="center">
 
 <img src="assets/logo.png" alt="SkyHand" width="140">
@@ -6,7 +8,7 @@
 
 *Garde des commandes en attente jusqu'à ce que le joueur soit dans le bon monde, puis les exécute.*
 
-<img src="https://img.shields.io/badge/Paper-26.3-f2a900?style=for-the-badge" alt="Paper 26.3"> <img src="https://img.shields.io/badge/Java-25-e76f00?style=for-the-badge" alt="Java 25"> <img src="https://img.shields.io/badge/SkyHand-Opale-3aa655?style=for-the-badge" alt="SkyHand Opale">
+<img src="https://img.shields.io/badge/Paper-26.3-f2a900?style=for-the-badge" alt="Paper 26.3"> <img src="https://img.shields.io/badge/Java-25-e76f00?style=for-the-badge" alt="Java 25"> <img src="https://img.shields.io/badge/SkyHand-archiv%C3%A9-3aa655?style=for-the-badge" alt="SkyHand archivé">
 
 </div>
 
@@ -16,7 +18,7 @@
 
 Garde des commandes en attente jusqu'à ce que le joueur soit dans le bon monde, puis les exécute.
 
-Utilisé sur : **Opale**.
+Utilisé sur : **aucun serveur**.
 
 ## Mode réseau (plusieurs Opale)
 
